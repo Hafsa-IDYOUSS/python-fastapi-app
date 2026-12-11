@@ -7,7 +7,7 @@ def test_root_message():
     client = TestClient(app)
     res = client.get("/")
     assert res.status_code == 200
-    assert res.json() == {"Bonjour de Hafsa - version 2"}
+    assert res.json() == {"message": "Bonjour de Hafsa - version 2"}
 
 
 def test_health_ok():
