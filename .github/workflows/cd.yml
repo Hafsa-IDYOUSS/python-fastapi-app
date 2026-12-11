@@ -53,6 +53,10 @@ jobs:
     needs: [docker-build-push]
     runs-on: ubuntu-latest
     environment: production
+
+    env:
+      KUBE_NAMESPACE: ${{ vars.OPENSHIFT_NAMESPACE }}
+
     defaults:
       run:
         working-directory: ./terraform
