@@ -17,4 +17,7 @@ def root():
 def health():
     return {"ok": True}
 
-# Test du filtre paths de GitHub Actions
+
+@app.get("/medicine")
+def medicine():
+    return {"ok": False}
